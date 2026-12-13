@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr. Namrata Singha Roy | Economist</title>
+  <meta name="description" content="Economist specializing in labor economics, gender studies, agricultural economics and econometrics. Academic profile of Dr. Namrata Singha Roy.">
+  <meta property="og:title" content="Dr. Namrata Singha Roy | Economist">
+  <meta property="og:description" content="Labor economics, gender studies, agricultural economics and econometrics.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --bg-alt: #f6f6f6;
+      --text: #1a1a1a;
+      --text-muted: #555555;
+      --border: #e2e2e2;
+      --accent: #222222;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 16px;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    nav {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0.9rem 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .site-name { font-weight: 700; font-size: 1.05rem; letter-spacing: -0.02em; }
+    .nav-links { display: flex; gap: 1.15rem; list-style: none; flex-wrap: wrap; }
+    .nav-links a { color: var(--text-muted); font-size: 0.88rem; font-weight: 500; }
+    .nav-links a:hover { color: var(--text); }
+    .container { max-width: 920px; margin: 0 auto; padding: 0 1.25rem; }
+    .hero {
+      padding: 3.25rem 0 2.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1.75rem;
+    }
+    .profile-img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--border);
+      background: var(--bg-alt);
+      flex-shrink: 0;
+    }
+    .profile-fallback {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      border: 2px solid var(--border);
+      background: var(--bg-alt);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 1.6rem;
+      color: var(--text-muted);
+      flex-shrink: 0;
+    }
+    .hero h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      margin-bottom: 0.35rem;
+    }
+    .hero .pronouns {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 0.4rem;
+    }
+    .hero .tagline {
+      color: var(--text-muted);
+      font-size: 1rem;
+      margin-bottom: 1rem;
+      max-width: 640px;
+    }
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.35rem;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+    .contact-row a { color: var(--text); font-weight: 500; }
+    .sectors {
+      margin-top: 0.9rem;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+    section {
+      padding: 2.6rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    section:last-of-type { border-bottom: none; }
+    h2 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 1.25rem;
+    }
+    h3 {
+      font-size: 1.02rem;
+      font-weight: 600;
+      margin-bottom: 0.2rem;
+    }
+    .meta {
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      margin-bottom: 0.5rem;
+    }
+    .entry { margin-bottom: 1.45rem; }
+    .entry:last-child { margin-bottom: 0; }
+    .entry p, .entry ul { font-size: 0.94rem; }
+    .entry ul { padding-left: 1.15rem; margin-top: 0.35rem; }
+    .entry li { margin-bottom: 0.28rem; }
+    .label {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+      margin-bottom: 0.4rem;
+      margin-top: 1.1rem;
+    }
+    .label:first-child { margin-top: 0; }
+    .pub-list, .talk-list, .simple-list {
+      list-style: none;
+      padding: 0;
+    }
+    .pub-list li, .talk-list li, .simple-list li {
+      margin-bottom: 0.95rem;
+      padding-bottom: 0.95rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.93rem;
+    }
+    .pub-list li:last-child,
+    .talk-list li:last-child,
+    .simple-list li:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-top: 0.35rem;
+    }
+    .tag {
+      background: var(--bg-alt);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 0.28rem 0.7rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+    }
+    footer {
+      padding: 2rem 0;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+    }
+    @media (max-width: 640px) {
+      .hero h1 { font-size: 1.65rem; }
+      .hero-inner { flex-direction: column; align-items: flex-start; }
+      .profile-img, .profile-fallback { width: 110px; height: 110px; }
+      .nav-links { gap: 0.85rem; }
+      section { padding: 2.1rem 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="site-name">Dr. Namrata Singha Roy</div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#supervision">Supervision</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-inner">
+          <img src="profile.jpg" alt="Dr. Namrata Singha Roy" class="profile-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="profile-fallback" aria-hidden="true">NSR</div>
+          <div>
+            <h1>Dr. Namrata Singha Roy</h1>
+            <p class="pronouns">She/Her</p>
+            <p class="tagline">Economist · Labor Economics · Gender Studies · Agricultural Economics · Econometrics</p>
+            <div class="contact-row">
+              <span>+91-8106568143</span>
+              <a href="mailto:namrata.singharoy@christuniversity.in">namrata.singharoy@christuniversity.in</a>
+              <a href="mailto:nsingharoy@gmail.com">nsingharoy@gmail.com</a>
+            </div>
+            <div class="contact-row" style="margin-top:0.55rem;">
+              <a href="https://scholar.google.com/citations?user=7s9U0DgAAAAJ&hl=en&authuser=1" target="_blank" rel="noopener">Google Scholar</a>
+              <a href="https://www.scopus.com/authid/detail.uri?authorId=57215196753" target="_blank" rel="noopener">Scopus</a>
+              <a href="https://www.linkedin.com/in/dr-namrata-singha-roy-phd-35248b69" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+            <p class="sectors"><strong>Functional areas:</strong> Teaching, Research, Analytics, Strategy, Policy</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2>Snapshot</h2>
+        <p>As an accomplished Economist with a decade of expertise in research, training, consulting, and teaching on both national and international platforms, my focus centers on gender, labor dynamics and agriculture. My research portfolio extensively delves into key areas such as female labor force participation, the intricacies of paid and unpaid work, women's empowerment, the nuanced dynamics of rural and urban labor markets, informalization of labor, gig economy, Farmer Producer Organization, farm profitability and the effectiveness of employment guarantee programs like MGNREGA. A proactive advocate for translating ideas into actionable initiatives, I have actively participated in projects supported by prestigious entities such as the Bill &amp; Melinda Gates Foundation, the Indian Council of Social Science Research, and the Indian Council of Agricultural Research. Sharing my insights at conferences and seminars, I've assumed roles as a keynote speaker, moderator of research events, and presenter. Committed to public engagement, I contribute articles to popular news columns. My unique blend of domain expertise, methodological skills encompassing economic, quantitative, and policy analysis, coupled with effective stakeholder communication, reflects my dedication to crafting impactful projects and policies.</p>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="container">
+        <h2>Work Experience</h2>
+        <div class="entry">
+          <h3>Assistant Professor</h3>
+          <p class="meta">CHRIST (Deemed to be University), Bengaluru · June 2019 — Present</p>
+        </div>
+        <div class="entry">
+          <h3>Assistant Professor</h3>
+          <p class="meta">Adamas University, Kolkata · February 2018 — May 2019</p>
+        </div>
+        <div class="entry">
+          <h3>Research Assistant</h3>
+          <p class="meta">Department of Economics, University of Calcutta · January 2017 — January 2018</p>
+        </div>
+        <div class="entry">
+          <h3>Scientific Officer</h3>
+          <p class="meta">International Crop Research Institute for Semi-Arid Tropics (ICRISAT), UN · March 2014 — April 2015</p>
+        </div>
+        <div class="entry">
+          <h3>Senior Research Associate</h3>
+          <p class="meta">Administrative Staff College of India, Hyderabad · March 2013 — February 2014</p>
+        </div>
+        <div class="entry">
+          <h3>Project Linked Personnel</h3>
+          <p class="meta">Indian Statistical Institute (ISI), Kolkata · March 2011 — March 2012</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="container">
+        <h2>Education</h2>
+        <div class="entry">
+          <h3>Ph.D. in Economics</h3>
+          <p class="meta">University of Calcutta · December 2012 — July 2017</p>
+        </div>
+        <div class="entry">
+          <h3>M.Sc. in Economics</h3>
+          <p class="meta">University of Calcutta · Econometric Methods and Applications · June 2007 — July 2009</p>
+        </div>
+        <div class="entry">
+          <h3>B.Sc. in Economics</h3>
+          <p class="meta">University of Calcutta · June 2004 — July 2007</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="publications">
+      <div class="container">
+        <h2>Publications</h2>
+
+        <p class="label">Journal Articles</p>
+        <ul class="pub-list">
+          <li>
+            <strong>Singha Roy, N.</strong>, Ghosh, N. (2024). “Understanding Labor Market Dynamics in Urban India Amidst the Pandemic: A Study Employing Supervised Learning Methods”. <em>Journal of Quantitative Economics</em>, Vol 22(3).
+            <a href="https://doi.org/10.1007/s40953-024-00413-x" target="_blank" rel="noopener">doi.org/10.1007/s40953-024-00413-x</a>
+          </li>
+          <li>
+            Biswas, A., <strong>Roy, N. S.</strong>, &amp; E, M. (2024). Gendered Informality: An Assessment of Operational Attributes and Entrepreneurial Performance of Female-Owned Enterprises in Jharkhand. <em>International Journal of Rural Management</em>.
+            <a href="https://doi.org/10.1177/09730052241292409" target="_blank" rel="noopener">doi.org/10.1177/09730052241292409</a>
+          </li>
+          <li>
+            Augustine, D. &amp; <strong>Singha Roy, N.</strong> (2024). “Rubber Politics in Kerala”. <em>Economic &amp; Political Weekly</em>, Vol 59 (10).
+            <a href="https://www.epw.in/journal/2024/10/letters/rubber-politics-kerala.html" target="_blank" rel="noopener">epw.in</a>
+          </li>
+          <li>
+            Bhogale, P. &amp; <strong>Singha Roy, N.</strong> (2023). “Impact of Government Advertisements about Agricultural Information in Sensitizing Rural Farmers: A Study of Marathwada region in Maharashtra”. <em>Journal of Rural Development</em>, Vol 41 (4).
+            <a href="https://doi.org/10.25175/jrd/2022/v41/i4/152107" target="_blank" rel="noopener">doi.org/10.25175/jrd/2022/v41/i4/152107</a>
+          </li>
+          <li>
+            <strong>Singha Roy, N.</strong>, Mandal N &amp; Khasnabis, R. K (2023). “Educational Deprivation of the Tribes: Insights from the Block-level Study”. <em>Economic &amp; Political Weekly</em>, Vol LVIII (35).
+            <a href="https://www.epw.in/journal/2023/35/special-articles/educational-deprivation-tribes.html" target="_blank" rel="noopener">epw.in</a>
+          </li>
+          <li>
+            Reddy, A.A.; Mittal, S.; <strong>Singha Roy, N.</strong>; Kanjilal-Bhaduri, S (2021). “Time Allocation between Paid and Unpaid Work among Men and Women: An Empirical Study of Indian Villages”. <em>Sustainability</em>, 13, 2671.
+            <a href="https://doi.org/10.3390/su13052671" target="_blank" rel="noopener">doi.org/10.3390/su13052671</a>
+          </li>
+          <li>
+            Reddy, A A. &amp; <strong>Singha Roy, N</strong> &amp; Pradeep, D. (2021). “Has India’s Employment Guarantee Program Achieved Intended Targets?” <em>Sage Open Journal</em>, Vol 11 (4).
+            <a href="https://doi.org/10.1177/21582440211052281" target="_blank" rel="noopener">doi.org/10.1177/21582440211052281</a>
+          </li>
+          <li>
+            <strong>Singha Roy, N</strong> (2020). “Wage Rate: Is this Return to Education or Return to Physical Capability? Evidence from Rural India”. <em>Indian Journal of Labour Economics</em>, 63 (1).
+            <a href="https://doi.org/10.1007/s41027-020-00205-w" target="_blank" rel="noopener">doi.org/10.1007/s41027-020-00205-w</a>
+          </li>
+          <li>
+            <strong>Singha Roy, N.</strong> &amp; Mukhopadhyay, I. (2019). “Emerging Challenges of Rural Labor Market: Insights from Indian Villages”. <em>Arthaniti: Journal of Economic Theory and Practice</em>, Vol.18 (1).
+            <a href="https://doi.org/10.1177/0976747918795227" target="_blank" rel="noopener">doi.org/10.1177/0976747918795227</a>
+          </li>
+          <li>
+            <strong>Singha Roy, N.</strong> &amp; Mukhopadhyay, I. (2017). “Fertility Induced Labor Market Bias in Female Labor Supply: A Cross-Country Analysis”. <em>Indian Journal of Human Development</em>, Vol 9(1).
+            <a href="https://doi.org/10.1177/0973703020150103" target="_blank" rel="noopener">doi.org/10.1177/0973703020150103</a>
+          </li>
+          <li>
+            Nagaraj N, Bantilan C, Pandey L &amp; <strong>Singha Roy N.</strong> (2016). “Impact of MGNREGA on Rural Agricultural Wages, Farm Productivity and Net Returns: An Economic Analysis across SAT Villages”. <em>Indian Journal of Agricultural Economics</em>, Vol 72(2).
+            <a href="https://isaeindia.org/wp-content/uploads/2020/11/04-Article-N-Nagaraj.pdf" target="_blank" rel="noopener">PDF</a>
+          </li>
+        </ul>
+
+        <p class="label">Chapters in Edited Books</p>
+        <ul class="pub-list">
+          <li>
+            Sutradhar, R., <strong>Singha Roy, N.</strong> (2024). Uneven Development and Migration: A Populist Perspective. In: Chacko Chennattuserry, J., Deshpande, M., Hong, P. (eds) <em>Encyclopedia of New Populism and Responses in the 21st Century</em>. Springer, Singapore.
+            <a href="https://link.springer.com/rwe/10.1007/978-981-99-7802-1_356" target="_blank" rel="noopener">Springer</a>
+          </li>
+          <li>
+            Augustine, D., <strong>Singha Roy, N.</strong> (2024). Insights into the Performance of Farmer Producer Companies: An Exploratory Analysis in Kerala, India. In: Awwad, B. (eds) <em>The AI Revolution: Driving Business Innovation and Research</em>. Studies in Systems, Decision and Control, vol 525. Springer, Cham.
+            <a href="https://link.springer.com/chapter/10.1007/978-3-031-54383-8_58" target="_blank" rel="noopener">Springer</a>
+          </li>
+          <li>
+            Augustine, D., <strong>Singha Roy, N.</strong> (2024). Quantifying the Impact: Assessing FPO Penetration in Indian Agriculture Through the Lens of the 2019 Situation Assessment Survey. In: El Khoury, R. (eds) <em>Anticipating Future Business Trends: Navigating Artificial Intelligence Innovations</em>. Studies in Systems, Decision and Control, vol 535. Springer, Cham.
+            <a href="https://link.springer.com/chapter/10.1007/978-3-031-63569-4_51" target="_blank" rel="noopener">Springer</a>
+          </li>
+          <li>
+            Nareppa, N., Murthy, S. K.; Chandrakanth, M.G., Bhattarai, M. and <strong>Singha Roy, N</strong>. (2018). ‘Economic Impacts of MGNREGA in Dryland Region of India: A Meso and Micro Study in Selected States’, in Madhusudan B., P.K. Viswanathan, Rudra N. Mishra, Cynthia Bantilan (eds.), <em>Employment Guarantee Programme and Dynamics of Rural Transformation in India: Challenges and Opportunities</em>, Springer, Singapore. ISBN: 978-981-10-6261-2.
+            <a href="https://link.springer.com/chapter/10.1007/978-981-10-6262-9_11" target="_blank" rel="noopener">Springer</a>
+          </li>
+          <li>
+            Ghosh, B. &amp; <strong>Singha Roy, N.</strong> (2012). ‘Science, Technology and Environment: Crisis in Civilization’, Chapter 4, in Majumder, A. et al. (Eds.), <em>Statistics and Development Issues</em>, Mittal Publication, New Delhi. ISBN 81-8324-418-1.
+          </li>
+        </ul>
+
+        <p class="label">Periodicals / Opinion</p>
+        <ul class="pub-list">
+          <li>
+            Indian Express, “Counting women’s care burden is not enough — ask what will free them from it”, 4 December 2026.
+            <a href="https://indianexpress.com/article/opinion/columns/counting-women-care-burden-not-enough-plfs-wages-work-10990997/" target="_blank" rel="noopener">indianexpress.com</a>
+          </li>
+          <li>
+            The Wire, “As Manufacturing Jobs Stall, West Bengal Turns to Unemployment Aid – Is It Enough?”, 17 March 2026.
+            <a href="https://thewire.in/labour/as-manufacturing-jobs-stall-west-bengal-turns-to-unemployment-aid-is-it-enough" target="_blank" rel="noopener">thewire.in</a>
+          </li>
+          <li>
+            News18, “The Changing Landscape of Women’s Work in Post-Pandemic India”, 5 February 2025.
+            <a href="https://www.news18.com/opinion/opinion-the-changing-landscape-of-womens-work-in-post-pandemic-india-9213234.html" target="_blank" rel="noopener">news18.com</a>
+          </li>
+          <li>
+            The Wire, “India Cannot Ignore the Tough Questions of Inequality in its Labour Market”, 31 August 2023.
+            <a href="https://thewire.in/labour/indian-labour-market-inequality-quality-women" target="_blank" rel="noopener">thewire.in</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="seminars">
+      <div class="container">
+        <h2>Seminar / Conference</h2>
+
+        <p class="label">Invited Speaker</p>
+        <ul class="talk-list">
+          <li>Invited Speaker, Roundtable Discussion on “Boosting the Female Labour Force Participation Ratio”, Womenovator, New Delhi, 2024.</li>
+          <li>Invited Speaker, <em>Anvikshan</em>, organised by the Research Society of Dr. B. R. Ambedkar School of Economics University, on “Informalization of Female Workforce: A Growing Trend”, Bengaluru, 2024.</li>
+          <li>Panelist, 81st Annual Conference of the Indian Society of Agricultural Economics, Panel: “Agrarian Distress, Farmers’ Protest and the Question of Women Farmers”, 2021.</li>
+          <li>Invited Speaker, “An Insight behind ‘Holding Women Back’ and COVID-19”, PwC, 5 July 2021.</li>
+          <li>Keynote Speaker, International Webinar on “Labouring Women in India: Post COVID-19 Crisis”, Dayananda Sagar College of Arts, Science and Commerce, Bangalore, 19 June 2020.</li>
+        </ul>
+
+        <p class="label">Paper Presenter</p>
+        <ul class="talk-list">
+          <li>“Occupational Preferences and Intergenerational Educational and Occupational Mobility”, 65th Annual Conference of the Indian Society of Labour Economics, ISEC, Bangalore, 2025.</li>
+          <li>“Quantifying the Impact: Assessing FPO Penetration in Indian Agriculture through the Lens of the 2019 Situation Assessment Survey”, 18th International Conference on Public Policy &amp; Management / 2nd International Conference on Economics, Business and Sustainability (ICEBS 2024), Kristu Jayanti College (Autonomous), Bangalore, 2024.</li>
+          <li>“Gendered Informality: An Assessment of Operational Attributes and Entrepreneurial Performance of Female owned enterprises in Jharkhand”, 18th International Conference on Public Policy &amp; Management, Indian Institute of Management (IIM) Bangalore, 2023.</li>
+          <li>“Labor market transition during pandemic: A study of urban India using supervised learning methods”, Ninth International Conference on Business Analytics and Intelligence, IIM Bangalore, 2022.</li>
+          <li>“Are Women in India in Gainful Employment? Insights from Labour Force survey”, 62nd Annual Conference of the Indian Society of Labour Economics, IIT Roorkee, 2022.</li>
+          <li>“Paradox of Digitalization in the Context of Indian Education”, III COVAITE, Argentine and Ibero-American Virtual Congress of Technology and Education, Centro Universitario Facvest Unifacvest, Brazil, 2020.</li>
+          <li>“Educational Deprivation in a Select Set of Tribal Region in India: A Comparative Analysis of Block Level Data”, XIV International Conference on Public Policy and Management, IIMB, 2019.</li>
+          <li>“Occupational Choice and Rural Sustainability: A Multinomial Logit Model with Village Level Data from Semi-arid region”, International Conference on Business, Economics and Sustainable Development, TERI University, 2018.</li>
+          <li>“Climate Change and female participation in semi-arid rural India”, Indian Association of Women’s Studies Eastern Regional Conference, Kolkata, 2018.</li>
+          <li>“Emerging Challenges of Rural Labor Market: Insights from Indian Villages”, International Workshop on Development, Growth and Regional Disparities, Department of Economics, University of Calcutta, 2015.</li>
+          <li>“Determinants of Rural Labor Supply and Feminisation of Agriculture: A Panel Data Model with SAT India”, 57th Annual Conference of the Indian Society of Labour Economics, Srinagar, 2015.</li>
+          <li>“Fertility Induced Labor Market Bias in Female Labor Supply: A Cross Country Analysis”, International Conference on Women’s World Congress – Gender in a Changing World, University of Hyderabad, 2014.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="entry">
+          <h3>Faculty Supervisor</h3>
+          <p class="meta">“Decolonizing Development: Are Tribal Youth Redefining Indigenous Economies? Evidence from the Gujjar Community of Himachal Pradesh”</p>
+          <p>Funded by ICSSR under the Yuva Shodh Pratibha Scheme: Youth and Decolonisation (Empowering the Students of Four-Year Undergraduate Programme under NEP 2020). ₹1,83,000. CHRIST (Deemed to be University), 2026.</p>
+        </div>
+        <div class="entry">
+          <h3>Principal Investigator</h3>
+          <p class="meta">“Waged Yet Unprotected: Changing Nature of Decent Work among Regular Waged Workers in India: With Special Reference to Bengaluru”</p>
+          <p>Seed Money Project, ₹2,00,000, 12 months. CHRIST (Deemed to be University), 2025.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="admin">
+      <div class="container">
+        <h2>Administrative Responsibilities</h2>
+        <ul class="simple-list">
+          <li>UG Coordinator</li>
+          <li>Placement Coordinator</li>
+          <li>Board of Studies (BoS) Coordinator</li>
+          <li>Class Teacher</li>
+          <li>Research Advisory Committee (RAC) Member</li>
+          <li>Young Economist Competition (YEC) Faculty Coordinator</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="supervision">
+      <div class="container">
+        <h2>PhD Supervision</h2>
+        <ul class="simple-list">
+          <li><strong>Arpita Chakraborty</strong> — Awarded (March 2026). Title: “Anomalies in the relationship between women’s Education and labour force participation in India”.</li>
+          <li><strong>Davis Augustine</strong> — Awarded (December 2025). Title: “Performance, collectivisation, and farmer satisfaction: accessing the dynamics of farmer producer companies in Kerala’s spices sector”.</li>
+          <li><strong>Prithwi Banik</strong> — Thesis submission expected January 2027. Title: “Challenge, Resilience, and Well-Being Dimensions of Gig Workers in Kolkata”.</li>
+          <li><strong>Tinanjali Dam</strong> — Thesis submission expected January 2027. Title: “Unequal access to education and structural inequality: seeing through intergenerational mobility and livelihood of tribals in Tripura”.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="reviewer">
+      <div class="container">
+        <h2>Article Reviewer</h2>
+        <div class="tags">
+          <span class="tag">Review of Development Economics</span>
+          <span class="tag">World Development</span>
+          <span class="tag">Journal of Social and Economic Development</span>
+          <span class="tag">Humanities &amp; Social Sciences Communications</span>
+          <span class="tag">Heliyon</span>
+          <span class="tag">Frontiers in Sociology</span>
+          <span class="tag">Artha Journal of Social Sciences</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Dr. Namrata Singha Roy · <a href="mailto:namrata.singharoy@christuniversity.in">namrata.singharoy@christuniversity.in</a> · <a href="https://www.linkedin.com/in/dr-namrata-singha-roy-phd-35248b69" target="_blank" rel="noopener">LinkedIn</a></p>
+    </div>
+  </footer>
+</body>
+</html>
